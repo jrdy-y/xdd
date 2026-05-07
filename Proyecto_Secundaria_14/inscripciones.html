@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripciones | Secundaria General No. 14</title>
+    <link rel="stylesheet" href="./styles/global.css">
+    <link rel="stylesheet" href="./styles/inscripciones.css">
+</head>
+<body>
+
+<header>
+    <div class="logo" style="color: var(--new-blue); font-weight: bold; font-size: 1.2rem;">
+        secundaria14ntz.com
+    </div>
+
+    <div class="mobile-controls">
+        <a href="tel:555-0123" class="phone-icon" style="color: var(--new-blue); font-size: 1.5rem; text-decoration: none;">📞</a>
+        <button id="menu-btn" class="hamburger">
+            <span style="font-size: 0.7rem; font-weight: bold; color: var(--new-blue);">MENU</span>
+            <div class="lines">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </button>
+    </div>
+
+    <nav id="nav-menu">
+        <button id="close-btn" class="close-btn">CLOSE ✕</button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="inscripciones.html">Inscripciones</a></li>
+            <li><a href="sobre-la-escuela.html">Sobre la escuela</a></li>
+            <li><a href="#">Avisos</a></li>
+            <li><a href="#">Documentos</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <section class="hero-inscripciones">
+        <div class="container">
+            <h1>Inscripciones Abiertas - Bienvenido a la Secundaria 14</h1>
+            <p>Inicia tu camino hacia el aprendizaje y la formación integral.</p>
+        </div>
+    </section>
+
+  <section class="glass-container section-m">
+    <h2 class="text-new-blue">Ficha de Inscripción 2024-2025</h2>
+    <form id="form-inscripcion" class="form-grid">
+        
+        <h3 class="form-subtitle">Datos del Alumno</h3>
+        <div class="input-group">
+            <input type="text" id="apellidoPaterno" placeholder="Apellido Paterno" required>
+            <input type="text" id="apellidoMaterno" placeholder="Apellido Materno" required>
+            <input type="text" id="nombreAlumno" placeholder="Nombre(s)" required>
+        </div>
+        <div class="input-group">
+            <input type="text" id="curpAlumno" placeholder="CURP" required>
+            <input type="date" id="fechaNacimiento" title="Fecha de Nacimiento" required>
+            <select id="sexo">
+                <option value="">Género</option>
+                <option value="M">Masculino</option>
+                <option value="F">Femenino</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="calle" placeholder="Calle y Número">
+            <input type="text" id="colonia" placeholder="Colonia / Fraccionamiento">
+            <input type="number" id="cp" placeholder="C.P.">
+        </div>
+
+        <hr class="form-divider">
+        <h3 class="form-subtitle">Datos del Padre</h3>
+        <div class="input-group">
+            <input type="text" id="nombrePadre" placeholder="Nombre Completo del Padre">
+            <input type="text" id="curpPadre" placeholder="CURP Padre">
+        </div>
+        <div class="input-group">
+            <input type="tel" id="telPadre" placeholder="Teléfono Celular">
+            <input type="text" id="ocupacionPadre" placeholder="Ocupación">
+        </div>
+
+        <hr class="form-divider">
+        <h3 class="form-subtitle">Datos de la Madre</h3>
+        <div class="input-group">
+            <input type="text" id="nombreMadre" placeholder="Nombre Completo de la Madre">
+            <input type="text" id="curpMadre" placeholder="CURP Madre">
+        </div>
+        <div class="input-group">
+            <input type="tel" id="telMadre" placeholder="Teléfono Celular">
+            <input type="text" id="ocupacionMadre" placeholder="Ocupación">
+        </div>
+
+        <button type="submit" class="btn-glass">Guardar Inscripción</button>
+    </form>
+</section>
+
+    <section class="faqs-section">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="section-title">FAQs</h2>
+            
+            <details class="faq-glass-item">
+                <summary>¿Cuáles son los requisitos para inscribirse?</summary>
+                <div class="faq-content">
+                    <p>Los requisitos para inscribirse incluyen tener una copia del acta de nacimiento, comprobante de domicilio, y un certificado de la escuela primaria anterior.</p>
+                </div>
+            </details>
+
+            <details class="faq-glass-item">
+                <summary>¿Cuáles son las fechas de inscripción?</summary>
+                <div class="faq-content"><p>Las fechas se publicarán próximamente en el apartado de Avisos. Mantente atento a nuestras redes.</p></div>
+            </details>
+
+            <details class="faq-glass-item">
+                <summary>¿Dónde puedo encontrar el formulario de inscripción?</summary>
+                <div class="faq-content"><p>El formulario oficial se encuentra en la parte inferior de esta misma página para que puedas llenarlo en línea.</p></div>
+            </details>
+
+            <details class="faq-glass-item">
+                <summary>¿Hay alguna cuota de inscripción?</summary>
+                <div class="faq-content"><p>La educación es gratuita. Solo se solicita una aportación voluntaria establecida por la asociación de padres de familia.</p></div>
+            </details>
+
+            <details class="faq-glass-item">
+                <summary>¿La secundaria ofrece becas?</summary>
+                <div class="faq-content"><p>Los estudiantes pueden aplicar a los programas de becas gubernamentales vigentes.</p></div>
+            </details>
+
+            <details class="faq-glass-item">
+                <summary>¿Cómo puedo comunicarme si tengo más preguntas?</summary>
+                <div class="faq-content"><p>Puedes utilizar los datos de contacto de la parte inferior o llamar directamente al número de la escuela.</p></div>
+            </details>
+        </div>
+    </section>
+
+    <section id="formulario-inscripcion" class="contacto-wrapper">
+        <div class="container" style="max-width: 900px;">
+            <h2 class="section-title">Formulario de Inscripción Oficial</h2>
+            
+            <div class="glass-form iframe-wrapper">
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfXveA5DY_tDlxwQzzjaAtgMdd9Vu_BIUgMYFZ77zOGJuv_Lg/viewform?embedded=true" width="640" height="455" frameborder="0" marginheight="0" marginwidth="0">Cargando…</iframe>
+            </div>
+
+            <div class="contacto-info-bottom">
+                <h3 class="contacto-title">Contacto y Ubicación</h3>
+                <ul class="contacto-list">
+                    <li>
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                        secundaria14ntz.com
+                    </li>
+                    <li>
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <span>Centenario Uno 426, Villa Esmeralda,<br>88799, Reynosa</span>
+                    </li>
+                    <li>
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        555-0123
+                    </li>
+                    <li>
+                        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        info@secundaria14ntz.com
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>Centenario Uno 426, Villa Esmeralda, 88799, Reynosa</p>
+            <p>info@secundaria14ntz.com | 555-0123</p>
+            <p>&copy; 2026 Escuela Secundaria General No. 14.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
